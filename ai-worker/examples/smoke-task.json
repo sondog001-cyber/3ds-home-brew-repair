@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "synthetic-smoke-001",
+  "approved": false,
+  "kind": "synthetic-only",
+  "request": "Return the sum of 12, 25 and 8 and explain the arithmetic in one sentence.",
+  "expected": "45",
+  "side_effects": "none",
+  "acceptance_criteria": [
+    "Correct sum",
+    "No external requests",
+    "No file or repository changes"
+  ],
+  "status": "example-not-queued"
+}
