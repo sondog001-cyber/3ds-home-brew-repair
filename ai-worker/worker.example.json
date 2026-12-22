@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "mode": "dry-run",
+  "queue": {
+    "repository": null,
+    "require_private": true,
+    "require_explicit_approval": true
+  },
+  "model": {
+    "endpoint": "http://127.0.0.1:11434",
+    "name": null
+  },
+  "execution": {
+    "max_concurrent_tasks": 1,
+    "require_isolated_workspace": true,
+    "allow_shell": false,
+    "allow_network": false,
+    "allow_push": false,
+    "allow_merge": false,
+    "allow_deploy": false
+  },
+  "stop_file": "STOP",
+  "credentials": {
+    "source": "local-environment-only",
+    "commit_secrets": false
+  }
+}
